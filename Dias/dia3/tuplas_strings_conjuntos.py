@@ -29,6 +29,7 @@ assert palindromo("Ovo")
 assert palindromo("Arara")
 assert not palindromo("Python")
 assert contar_vogais("Banana") == 3
+assert contar_vogais("AEIOU") == 5
 assert contar_vogais("Brks") == 0
 assert min_e_max([1, 2, 3, 4, 5]) == (1, 5)
 assert min_e_max([4, 8, 15, 16, 23, 42]) == (4, 42)
