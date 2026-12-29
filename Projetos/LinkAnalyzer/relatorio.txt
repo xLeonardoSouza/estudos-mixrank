@@ -1,0 +1,4 @@
+www.youtube.com : 3
+www.instagram.com : 3
+www.linkedin.com : 3
+www.pythonprodigy.com : 1
